@@ -100,13 +100,15 @@
     color: var(--muted);
     margin-top: 4px;
 }
-.dashcardnext {
+.dashcardnext,
+.lastdashcard {
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: 14px;
     padding: 20px 24px;
 }
-.card-row {
+.card-row,
+.firstrow {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -152,4 +154,95 @@
 .dashbutton.primary {
     background: var(--brown);
     color: #fff;
+}
+.dashbutton.primary:hover {
+    background: #7f511f;
+    border-color: #7f511f;
+}
+.confirmed {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+.confirmed.success {
+    background: #e3efd6;
+    color: #27500a;
+}
+.dashstats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+.dashstats .dashcard {
+    padding: 20px 24px;
+}
+.dashstats small {
+    display: block;
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 4px;
+}
+.dashstats b {
+    font-size: 24px;
+    font-weight: 800;
+}
+.lastdashcard h3 {
+    font-size: 18px;
+    font-weight: 800;
+}
+.dashlink {
+    color: var(--brown);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.dashlink:hover {
+    text-decoration: underline;
+}
+.bookingslist {
+    list-style-type: none;
+    margin-top: 8px;
+    padding: 0;
+}
+.bookingslist li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    border-top: 2px solid var(--border);
+}
+
+.bookingslist strong {
+    display: block;
+}
+.bookingslist small {
+    color: var(--muted);
+    font-size: 13px;
+}
+.completed {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+.completed.muted {
+    background: #ece6d6;
+    color: #4a4238;
+}
+.dashstats .dashcard {
+    border: 2px solid var(--border);
+    margin-top: 6px;
+    border-radius: 10px;
+    padding: 10px 6px;
+}
+.dashmain {
+    padding: 40px;
+    max-width: none;
+    min-width: 0;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
