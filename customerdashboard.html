@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>CustomerDashboard</title>
+        <link rel="icon" type="image/svg+xml" href="images/sg-logo-mark.svg" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        />
+        <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+        <link rel="stylesheet" href="customerdashboard.css" />
+        <link href="https://unpkg.com" rel="stylesheet" />
+    </head>
+    <body class="customerdashboard">
+        <aside class="dashsidebar">
+            <a class="dashlogo" href="index.html">
+                <img src="images/sg-logo-mark.svg" alt="" />
+                <span>SGHairstudio</span>
+            </a>
+            <nav class="navdash">
+                <a class="active" href="dashboard.html">
+                    <i class="fa-solid fa-table-columns"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#">
+                    <i class="fa-regular fa-calendar"></i>
+                    <span>My bookings</span>
+                </a>
+                <a href="#">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>Find a barber</span>
+                </a>
+                <a href="#">
+                    <i class="fa-regular fa-heart"></i>
+                    <span>Favourites</span>
+                </a>
+                <a href="#">
+                    <i class="fa-regular fa-user"></i>
+                    <span>Profile</span>
+                </a>
+            </nav>
+
+            <a class="dash-logout" href="login.html">
+                <i class="bx bx-log-out"></i>
+                <span>Log out</span>
+            </a>
+        </aside>
+
+        <main class="dashmain">
+            <header class="dashheader">
+                <div>
+                    <h1 id="greeting">Greetings, Karabo</h1>
+                    <p>Here's what's coming up.</p>
+                </div>
+                <a class="dash-btn primary" href="#">
+                    <i class="fa-solid fa-plus"></i>
+                    Book a haircut
+                </a>
+            </header>
+
+            <section class="dashcardnext">
+                <div class="card-row">
+                    <span class="next-appointment">Next Appointment</span>
+                    <span class="Confirmed">Confirmed</span>
+                </div>
+                <h2>Fade</h2>
+                <p>With Karabo Kgowa, Saturday 14 November at 10:30</p>
+                <div class="card-actions">
+                    <a class="dashbutton" href="#">Reschedule</a>
+                    <a class="dashbutton" href="#">Cancel</a>
+                    <a class="dashbutton" href="https://maps.app.goo.gl/Y4bfTq51n4mpq15u7">
+                        Directions
+                    </a>
+                </div>
+            </section>
+            <section class="dashstats">
+                <div class="totalcuts">
+                    <small>Total Cuts</small>
+                    <b>15</b>
+                </div>
+                <div class="nextvisit">
+                    <small>Next Visit</small>
+                    <b>In 4 Days</b>
+                </div>
+                <div class="favbarber">
+                    <small>Favourite Barber</small>
+                    <b>Einaf Burbs</b>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Login</title>
+        <script src="main.js" defer type="module"></script>
+        <link rel="stylesheet" href="style.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        />
+    </head>
+    <body>
+        <section class="loginpage">
+            <div class="wrapper">
+                <img src="images/sg-logo-mark.svg" alt="SGHairstudio logo" />
+                <form action="">
+                    <h1>Welcome Back</h1>
+                    <p>Sign in to access your account</p>
+                    <div class="google">
+                        <a href="#">
+                            <i class="fa-brands fa-google"></i>
+                            <span>Continue with Google</span>
+                        </a>
+                    </div>
+                    <div class="divider">
+                        <hr />
+                        <span id="googlespan">Or sign in with email</span>
+                        <hr />
+                    </div>
+                    <div class="login-input">
+                        <span id="email">Email Address</span>
+                        <input
+                            type="email"
+                            id="emailaddress"
+                            name="email"
+                            placeholder="youremail@gmail.com"
+                            required
+                        />
+                        <br />
+                        <span id="Password">Password</span>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                            required
+                        />
+                        <br />
+                        <div class="rememberorforgot">
+                            <label>
+                                <input type="checkbox" id="checkbox" />
+                                Remember me
+                            </label>
+                            <a href="#">Forgot Password?</a>
+                        </div>
+                        <button>
+                            <a href="#" id="signin">Sign In</a>
+                            <i class="fa-solid fa-arrow-right-long"></i>
+                        </button>
+                        <div class="alternative">
+                            <p>Don't have an account?</p>
+                            <a href="#">Sign up here</a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </body>
+</html>

@@ -1,0 +1,1882 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+@font-face {
+    font-family: 'THEBOLDFONT';
+    src: url(fonts/THEBOLDFONT-FREEVERSION.otf) format('opentype');
+    font-weight: 500;
+}
+@font-face {
+    font-family: 'Bremlin';
+    src: url(fonts/Bremlin.otf) format('opentype');
+}
+@font-face {
+    font-family: 'ARIALNARROW';
+    src: url(fonts/arial_narrow_7.ttf) format('truetype');
+}
+@font-face {
+    font-family: 'Brunson';
+    src: url(fonts/Brunson.ttf) format('truetype');
+}
+.hero {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('images/images.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.hero .navbar {
+    background: white;
+    border: 1px solid rgb(220, 215, 215);
+    font-family: 'JAKARTA';
+    padding: 15px 20px;
+    position: fixed;
+    align-items: center;
+    border-radius: 10px;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    gap: 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    top: 0;
+    z-index: 9999;
+    margin-top: 20px;
+}
+
+.hero .navdiv {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 20px;
+    margin-left: 30px;
+}
+.hero .navdetails {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    position: relative;
+}
+
+.navlinks {
+    display: flex;
+    gap: 2rem;
+    transform: translateX(-100px);
+}
+.hero ul .navbuttons {
+    font-size: 20px;
+    display: flex;
+    gap: 3px;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.hero button {
+    background: transparent;
+    color: black;
+    border-radius: 5px;
+    border: 1px solid black;
+    padding: 5px 20px;
+    box-shadow: none;
+    transition: 0.5s;
+}
+.hero button a {
+    color: black;
+    font-family: 'JAKARTA';
+    font-size: 15px;
+}
+
+.hero .logo a {
+    color: black;
+    font-family: 'JAKARTA';
+    font-size: 30px;
+    font-weight: 1000px;
+    left: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.hero .logo img {
+    height: 40px;
+    width: 40px;
+}
+.hero button:hover {
+    background: black;
+    color: white;
+}
+.hero button:hover a {
+    color: white;
+}
+.hero li {
+    list-style: none;
+    display: inline-block;
+    padding: 10px;
+}
+.hero li a {
+    color: black;
+}
+.hero button i {
+    margin-right: 8px;
+}
+
+.hero .navlinks li a:hover {
+    color: black;
+    transition: 0.5 ease-in-out;
+}
+.hero .navlinks li a {
+    position: relative;
+}
+.hero .navlinks li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: black;
+    left: 0;
+    bottom: -5px;
+    transition: width 0.3s ease;
+}
+.hero .navlinks li a:hover::after {
+    width: 100%;
+}
+.hero .hero-content {
+    text-align: center;
+    padding: 120px 20px 80px;
+}
+.hero .hero-content .live-badge {
+    width: fit-content;
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 6px 8px;
+    margin: 0 auto;
+}
+.hero .hero-content span {
+    font-size: 20px;
+    color: white;
+    font-family: 'calibri';
+}
+.hero .hero-content .hero-text {
+    font-size: 50px;
+    color: white;
+    font-family: THEBOLDFONT;
+    font-weight: 600;
+    padding-top: 50px;
+}
+.hero .hero-content .hero-text span {
+    font-family: 'THEBOLDFONT';
+    font-size: 60px;
+}
+.hero .hero-content .hero-text span #red {
+    font-family: 'THEBOLDFONT';
+    font-size: 60px;
+    color: red;
+}
+.hero .info {
+    font-family: 'Calibri';
+    color: white;
+    padding-top: 20px;
+}
+.hero .info h1 {
+    font-size: 25px;
+}
+.hero .info p {
+    font-size: 20px;
+    font-weight: 500;
+    padding-top: 20px;
+    color: rgb(240, 231, 231);
+    font-family: 'JAKARTA';
+}
+.hero .divbuttons {
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 0 auto;
+}
+.hero .divbuttons span {
+    color: rgb(135, 91, 91);
+    font-family: 'Arial';
+    font-size: 20px;
+}
+.hero .divbuttons .divbutton1 {
+    background: white;
+    color: rgb(135, 91, 91);
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+.hero .divbuttons .divbutton2 {
+    background: white;
+    color: rgb(135, 91, 91);
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+.hero .divbuttons .divbutton3 {
+    background: white;
+    color: rgb(135, 91, 91);
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+.hero .divbuttons .divbutton4 {
+    background: white;
+    color: rgb(135, 91, 91);
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+.hero .functionbuttons {
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.hero .functionbuttons .booknow button {
+    background: rgb(155, 100, 42);
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+}
+.hero .functionbuttons .booknow button:hover {
+    scale: 1.1;
+}
+.hero .functionbuttons .booknow button a {
+    color: black;
+}
+.hero .functionbuttons .joinnow button {
+    border: 1px solid white;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.hero .functionbuttons .joinnow button:hover {
+    scale: 1.1;
+    background: transparent;
+}
+.hero .functionbuttons .joinnow button a {
+    color: white;
+}
+.content-hero .hero-content .live-badge span {
+    font-family: 'JAKARTA';
+    font-size: 15px;
+}
+.content-hero .hero-content .info {
+    font-family: 'JAKARTA';
+}
+.content-hero .hero-content .divbuttons span {
+    font-family: 'JAKARTA';
+}
+.content-hero .hero-content .divbuttons .divbutton1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.content-hero .hero-content .divbuttons .divbutton2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.content-hero .hero-content .divbuttons .divbutton3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.content-hero .hero-content .divbuttons .divbutton4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.bookingNjoining {
+    background: rgb(242, 238, 226);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 70vh;
+    padding-top: 30px;
+}
+.bookingNjoining .containers {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-top: 60px;
+}
+.bookingNjoining .containers .container1 {
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-radius: 23px;
+
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.15),
+        0 4px 15px rgba(0, 0, 0, 0.15);
+    padding: 10px;
+    padding-top: 30px 25px;
+}
+.bookingNjoining .container1 #customers {
+    font-family: 'JAKARTA';
+    color: rgb(3, 3, 3);
+    font-size: 18px;
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+.bookingNjoining .containers .container1 .info1 span {
+    padding-top: 50px;
+    font-family: 'ARIALNARROW';
+    color: rgb(45, 35, 35);
+    font-size: 40px;
+}
+.bookingNjoining .containers .container1 p {
+    padding-top: 10px;
+    font-family: 'JAKARTA';
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+.bookingNjoining .containers .container1 .booknow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.bookingNjoining .containers .container1 .booknow button {
+    border: 1px solid rgb(239, 217, 159);
+    box-shadow: none;
+    border-radius: 10px;
+    background: rgb(240, 233, 214);
+    padding: 10px 20px;
+    transition: all 0.3s ease-in-out;
+}
+.bookingNjoining .containers .container1 .booknow button:hover {
+    scale: 1.1;
+}
+
+.bookingNjoining .containers .container1 .booknow a {
+    font-size: 18px;
+    color: black;
+    font-family: 'JAKARTA';
+}
+.bookingNjoining .containers .container2 {
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-radius: 23px;
+
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.15),
+        0 4px 15px rgba(0, 0, 0, 0.15);
+    padding: 10px;
+    padding-top: 30px 25px;
+}
+.bookingNjoining .container2 #barbers {
+    font-family: 'JAKARTA';
+    color: rgb(3, 3, 3);
+    font-size: 18px;
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bookingNjoining .containers .container2 .info2 span {
+    padding-top: 50px;
+    font-family: 'ARIALNARROW';
+    color: rgb(45, 35, 35);
+    font-size: 40px;
+}
+.bookingNjoining .containers .container2 p {
+    padding-top: 10px;
+    font-family: 'JAKARTA';
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+.bookingNjoining .containers .container2 .joinnow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bookingNjoining .containers .container2 .joinnow button {
+    border: 1px solid rgb(239, 217, 159);
+    box-shadow: none;
+    border-radius: 10px;
+    background: rgb(240, 233, 214);
+    padding: 10px 20px;
+    transition: all 0.3s ease-in-out;
+}
+.bookingNjoining .containers .container2 .joinnow button:hover {
+    scale: 1.1;
+}
+.bookingNjoining .containers .container2 .joinnow a {
+    font-size: 18px;
+    color: black;
+    font-family: 'JAKARTA';
+}
+@font-face {
+    font-family: 'JAKARTA';
+    src: url('fonts/PlusJakartaSans-VariableFont_wght.ttf') format(truetype);
+}
+.more-content {
+    background-color: rgb(240, 233, 214);
+    min-height: 80vh;
+}
+.more-content .more-content-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    padding-top: 50px;
+}
+.more-content .more-content-info span {
+    font-family: 'JAKARTA';
+    font-weight: 800;
+    color: black;
+    font-size: 3rem;
+}
+.more-content .more-content-info p {
+    font-family: 'JAKARTA';
+    font-weight: 500;
+    color: rgb(74, 66, 66);
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+.more-content .more-content-containers {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 2rem;
+}
+.more-content .more-content-containers .container1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 15px 20px;
+    background-color: rgb(237, 225, 191);
+    border-radius: 10px;
+    border: 1px solid rgb(235, 208, 134);
+    gap: 1.5rem;
+    padding: 20px;
+}
+.more-content .more-content-containers .container1 i {
+    font-size: 2rem;
+}
+.more-content .more-content-containers .container1 span {
+    font-size: 2rem;
+    font-weight: 800;
+    font-family: 'JAKARTA';
+}
+.more-content .more-content-containers .container1 p {
+    font-weight: 500;
+    font-family: 'JAKARTA';
+}
+.more-content .more-content-containers .container2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 30px 20px;
+    background-color: rgb(237, 225, 191);
+    border-radius: 10px;
+    border: 1px solid rgb(235, 208, 134);
+    gap: 1.5rem;
+}
+.more-content .more-content-containers .container2 i {
+    font-size: 2rem;
+}
+.more-content .more-content-containers .container2 span {
+    font-size: 2rem;
+    font-weight: 800;
+    font-family: 'JAKARTA';
+}
+.more-content .more-content-containers .container2 p {
+    font-weight: 500;
+    font-family: 'JAKARTA';
+}
+.more-content .more-content-containers .container3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 15px 20px;
+    background-color: rgb(237, 225, 191);
+    border-radius: 10px;
+    border: 1px solid rgb(235, 208, 134);
+    gap: 1.5rem;
+    padding: 20px;
+}
+.more-content .more-content-containers .container3 i {
+    font-size: 2rem;
+}
+.more-content .more-content-containers .container3 span {
+    font-size: 2rem;
+    font-weight: 800;
+    font-family: 'JAKARTA';
+}
+.more-content .more-content-containers .container3 p {
+    font-weight: 500;
+    font-family: 'JAKARTA';
+}
+.whyus {
+    background-color: rgb(237, 225, 191);
+    min-height: 80vh;
+}
+.whyus .whyuscontent {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    transform: translateY(-50px);
+}
+.whyus .whyuscontent .image {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.whyus .whyuscontent .image img {
+    margin-top: 150px;
+    width: 80%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    border-radius: 20px;
+}
+.whyus .whyuscontent .whyusinfo {
+    margin-top: 50px;
+    gap: 1rem;
+}
+.whyus .whyuscontent .whyusinfo #why {
+    font-family: 'JAKARTA';
+    font-weight: 700;
+    color: black;
+    font-size: 3rem;
+    padding-top: 10px;
+    margin-bottom: 30px;
+}
+.whyus .whyuscontent .whyusinfo ul {
+    margin-top: 50px;
+}
+.whyus .whyuscontent .whyusinfo .infobox1 {
+    margin-top: 20px;
+    margin-left: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    transition: all 0.3s ease-in-out;
+}
+.whyus .whyuscontent .whyusinfo ul {
+    list-style-type: none;
+}
+
+.whyus .whyuscontent .whyusinfo .infobox1:hover {
+    background: rgb(239, 234, 219);
+    border-radius: 10px;
+}
+.whyus .whyuscontent .whyusinfo .infobox1 i {
+    padding-top: 10px;
+    font-size: 30px;
+}
+.whyus .whyuscontent .whyusinfo .infobox1 .info1 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.whyus .whyuscontent .whyusinfo .infobox1 .info1 span {
+    font-size: 20px;
+    font-family: 'JAKARTA';
+    font-weight: 700;
+    margin-left: 10px;
+}
+.whyus .whyuscontent .whyusinfo .infobox1 .info1 p {
+    font-size: 15px;
+    font-family: 'JAKARTA';
+    font-weight: 500;
+    margin-left: 10px;
+}
+.whyus .whyuscontent .whyusinfo .infobox2 {
+    margin-top: 20px;
+    margin-left: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    transition: all 0.3s ease-in-out;
+}
+.whyus .whyuscontent .whyusinfo ul {
+    list-style-type: none;
+}
+.whyus .whyuscontent .whyusinfo .infobox2:hover {
+    background: rgb(239, 234, 219);
+    border-radius: 10px;
+}
+.whyus .whyuscontent .whyusinfo .infobox2 i {
+    padding-top: 30px;
+    font-size: 30px;
+    margin-left: -40px;
+}
+.whyus .whyuscontent .whyusinfo .infobox2 .info2 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 3px;
+}
+.whyus .whyuscontent .whyusinfo .infobox2 .info2 span {
+    font-size: 20px;
+    font-family: 'JAKARTA';
+    font-weight: 700;
+    margin: 10px;
+}
+.whyus .whyuscontent .whyusinfo .infobox2 .info2 p {
+    font-size: 15px;
+    font-family: 'JAKARTA';
+    font-weight: 500;
+    margin-left: 10px;
+}
+.whyus .whyuscontent .whyusinfo .infobox3 {
+    margin-top: 20px;
+    margin-left: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    transition: all 0.3s ease-in-out;
+}
+.whyus .whyuscontent .whyusinfo ul {
+    list-style-type: none;
+}
+
+.whyus .whyuscontent .whyusinfo .infobox3:hover {
+    background: rgb(239, 234, 219);
+    border-radius: 10px;
+}
+.whyus .whyuscontent .whyusinfo .infobox3 i {
+    padding-top: 10px;
+    font-size: 25px;
+    margin-left: 40px;
+}
+.whyus .whyuscontent .whyusinfo .infobox3 .info3 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.whyus .whyuscontent .whyusinfo .infobox3 .info3 span {
+    font-size: 20px;
+    font-family: 'JAKARTA';
+    font-weight: 700;
+    margin-left: 30px;
+}
+.whyus .whyuscontent .whyusinfo .infobox3 .info3 p {
+    font-size: 15px;
+    font-family: 'JAKARTA';
+    font-weight: 500;
+    margin-left: 30px;
+}
+.contact {
+    background: rgb(245, 239, 218);
+    min-height: 60vh;
+}
+.contact .info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+.contact .info span {
+    font-family: 'JAKARTA';
+    font-weight: 800;
+    margin-top: 40px;
+    font-size: 50px;
+}
+.contact .info p {
+    font-family: 'JAKARTA';
+    font-weight: 500;
+    font-size: 20px;
+}
+.contact .info #ci {
+    margin-top: 50px;
+    font-family: 'JAKARTA';
+    font-weight: 600;
+    font-size: 23px;
+}
+.contact .containers {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.contact .containers .contact-information {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 30px;
+}
+.contact .containers .contact-information .email {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.contact .containers .contact-information .email i {
+    font-size: 20px;
+}
+.contact .containers .contact-information .email span {
+    font-family: 'JAKARTA';
+    font-weight: 600;
+    font-size: 20px;
+}
+.contact .containers .contact-information .email p {
+    font-family: 'JAKARTA';
+    font-weight: 500;
+    font-size: 18px;
+    color: rgb(103, 90, 52);
+}
+.contact .containers .contact-information .whatsapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.contact .containers .contact-information .whatsapp i {
+    font-size: 20px;
+}
+.contact .containers .contact-information .whatsapp span {
+    font-family: 'JAKARTA';
+    font-weight: 600;
+    font-size: 20px;
+}
+.contact .containers .contact-information .whatsapp p {
+    font-family: 'JAKARTA';
+    font-weight: 500;
+    font-size: 18px;
+    color: rgb(103, 90, 52);
+}
+.contact .containers .contact-information .operating-hours {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.contact .containers .contact-information .operating-hours i {
+    font-size: 20px;
+}
+.contact .containers .contact-information .operating-hours span {
+    font-family: 'JAKARTA';
+    font-weight: 600;
+    font-size: 20px;
+}
+.contact .containers .contact-information .operating-hours p {
+    font-family: 'JAKARTA';
+    font-weight: 500;
+    font-size: 18px;
+    color: rgb(103, 90, 52);
+}
+.contact .containers .contact-information .location {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.contact .containers .contact-information .location i {
+    font-size: 20px;
+}
+.contact .containers .contact-information .location span {
+    font-family: 'JAKARTA';
+    font-weight: 600;
+    font-size: 20px;
+}
+.contact .containers .contact-information .location p {
+    font-family: 'JAKARTA';
+    font-weight: 500;
+    font-size: 18px;
+    color: rgb(103, 90, 52);
+}
+footer {
+    background: rgb(255, 255, 255);
+    min-height: 50vh;
+}
+footer .bottomdivs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+footer .bottomdivs .bottomdiv1 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+footer .bottomdivs .bottomdiv1 .content {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+    font-family: 'JAKARTA';
+}
+footer .bottomdivs .bottomdiv1 .content #name {
+    font-family: 'THEBOLDFONT';
+    font-size: 20px;
+    font-weight: 500;
+}
+footer .bottomdivs .bottomdiv1 .content #contact {
+    font-family: 'JAKARTA';
+    font-size: 15px;
+}
+.bottomdiv1 #email {
+    color: rgb(103, 90, 52);
+}
+footer .bottomdiv2 .content ul {
+    list-style-type: none;
+}
+footer .bottomdiv2 .content span {
+    font-family: 'THEBOLDFONT';
+    font-size: 15px;
+    font-weight: 400;
+}
+footer .bottomdiv2 .content .listdiv {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    font-family: 'JAKARTA';
+}
+footer a {
+    color: black;
+}
+footer .bottomdiv3 .content ul {
+    list-style-type: none;
+}
+footer .bottomdiv3 .content span {
+    font-family: 'THEBOLDFONT';
+    font-size: 15px;
+    font-weight: 400;
+}
+footer .bottomdiv3 .content .listdiv {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 70px;
+    font-family: 'JAKARTA';
+}
+footer .bottomdiv3 .content .listdiv a {
+    position: relative;
+    top: -50px;
+    color: black;
+}
+footer hr {
+    width: 90%;
+    color: rgb(103, 90, 52);
+    margin: 20px auto;
+}
+footer .footerdiv {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+}
+
+footer .footerdiv .divdetails {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row;
+    gap: 30px;
+    list-style-type: none;
+    margin-left: 80px;
+    font-family: 'JAKARTA';
+}
+footer .footerdiv span {
+    margin-right: 80px;
+    text-align: right;
+    font-family: 'JAKARTA';
+}
+
+.loginpage {
+    background: rgb(248, 245, 232);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: 'JAKARTA';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.wrapper p {
+    text-align: center;
+}
+.wrapper h1 {
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+}
+.wrapper img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 40px;
+}
+.wrapper .google {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(155, 100, 42);
+    color: white;
+    margin-top: 30px;
+    border-radius: 15px;
+    padding: 15px 100px;
+    gap: 20px;
+}
+.wrapper .google span,
+.wrapper .google i {
+    font-size: 15px;
+    color: white;
+    font-weight: 400;
+}
+.wrapper .divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.wrapper .divider hr {
+    flex: 1;
+    border: none;
+    height: 1px;
+    background-color: rgb(79, 58, 35);
+}
+
+.wrapper .divider #googlespan {
+    font-family: 'JAKARTA';
+    font-size: 15px;
+    color: rgb(30, 21, 11);
+    font-weight: 300;
+    white-space: nowrap;
+}
+.login-input {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+}
+.login-input input {
+    height: 30px;
+    width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+}
+.login-input #signin {
+    color: white;
+}
+
+.login-input #emailaddress,
+.login-input #password {
+    align-items: flex-start;
+    font-family: 'JAKARTA';
+    font-size: 15px;
+    border: none;
+}
+.login-input input[type='email']:hover {
+    border-color: #e9b900;
+    outline: 2px solid #e9b900;
+    outline-offset: 2px;
+}
+.login-input input[type='password']:hover {
+    border-color: #e9b900;
+    outline: 2px solid #e9b900;
+    outline-offset: 2px;
+}
+
+.rememberorforgot {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.rememberorforgot label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    text-wrap: nowrap;
+    font-size: 15px;
+}
+
+.rememberorforgot a {
+    align-items: flex-end;
+    text-decoration: none;
+    color: black;
+}
+.rememberorforgot a:hover {
+    text-decoration: underline;
+}
+.login-input button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(155, 100, 42);
+    color: white;
+    margin-top: 30px;
+    border-radius: 15px;
+    padding: 15px 100px;
+    gap: 20px;
+    border: none;
+    width: 100%;
+}
+.login-input #signin {
+    font-size: 15px;
+}
+.login-input .alternative {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.login-input .alternative a {
+    color: black;
+}
+.login-input .alternative a:hover {
+    text-decoration: underline;
+}
+.aboutuspage {
+    --bg: #eff6ff; /* light blue background */
+    --ink: #0b1220; /* main text colour */
+    --muted: #475569; /* softer grey for small labels */
+    --blue: #1d4ed8; /* accent blue for numbers and main button */
+    --gold: #f5b301; /* accent gold for quote bar and tribute title */
+    --card: #ffffff; /* white background for stat boxes */
+    --line: #cbd5e1; /* light grey divider line */
+
+    background: var(--bg); /* paints the section light blue */
+    color: var(--ink); /* default text colour */
+    font-family: 'JAKARTA', system-ui, sans-serif; /* Google font, with fallback */
+    padding: 48px 24px 80px; /* space inside: top, left/right, bottom */
+}
+
+/* Reset only inside this section */
+.aboutuspage * {
+    box-sizing: border-box; /* padding and borders count inside an element's width */
+    margin: 0; /* removes default browser spacing */
+}
+
+/* ==========================================================
+   MAIN LAYOUT
+   ========================================================== */
+.aboutwrapper {
+    max-width: 1200px; /* never wider than 1200px */
+    margin: 0 auto; /* centres the wrapper on the screen */
+    display: grid; /* two-column layout */
+    grid-template-columns: 1.1fr 1fr; /* left column slightly wider than right */
+    gap: 48px; /* space between the columns */
+    align-items: center; /* centres the story vertically beside the photo */
+}
+
+/* ==========================================================
+   LEFT SIDE: HEADING + PHOTO
+   ========================================================== */
+.aboutuspage .container1 h1 {
+    font-size: 1.1rem; /* small "About Us" label above the headline */
+    font-weight: 400; /* normal weight */
+    margin-bottom: 12px; /* gap before the big headline */
+}
+
+.aboutuspage .container1 span {
+    display: block; /* each span sits on its own line */
+    font-size: clamp(2.2rem, 5vw, 3.8rem); /* responsive size: min 2.2rem, max 3.8rem */
+    font-weight: 800; /* extra bold */
+    line-height: 1.1; /* tight line spacing */
+    white-space: nowrap;
+}
+
+.aboutuspage .container1 img {
+    display: block; /* removes the small gap browsers add under images */
+    width: 100%; /* fills the column */
+    aspect-ratio: 4 / 5; /* portrait shape */
+    object-fit: cover; /* crops to fit without stretching */
+    border-radius: 28px; /* rounded corners */
+    margin-top: 40px; /* space between the headline and the photo */
+}
+
+/* ==========================================================
+   RIGHT SIDE: STORY TEXT
+   ========================================================== */
+.story {
+    font-size: 1.15rem; /* slightly larger text for easy reading */
+    line-height: 1.7; /* generous line spacing */
+    margin-top: calc(clamp(2.2rem, 5vw, 3.8rem) * 2.2 + 70px);
+}
+
+.story p + p {
+    margin-top: 14px; /* space only between one paragraph and the next */
+}
+
+.story strong {
+    font-weight: 800; /* makes "SGHairstudio" extra bold */
+}
+
+/* Pull quote */
+.quote {
+    margin: 28px 0; /* space above and below */
+    padding: 4px 0 4px 20px; /* 20px gap after the gold bar */
+    border-left: 5px solid var(--gold); /* gold bar on the left */
+    font-size: 1.5rem; /* larger so it stands out */
+    font-weight: 500; /* medium weight */
+    line-height: 1.35; /* line spacing */
+    font-style: italic; /* slanted text */
+}
+
+/* ==========================================================
+   STATS ROW
+   ========================================================== */
+.stats {
+    display: grid; /* grid for the boxes */
+    grid-template-columns: repeat(3, 1fr); /* three equal columns */
+    gap: 12px; /* space between boxes */
+    margin: 28px 0; /* space above and below the row */
+}
+
+.stat {
+    background: var(--card); /* white box */
+    border-radius: 16px; /* rounded corners */
+    padding: 18px 14px; /* space inside the box */
+}
+
+.stat b {
+    display: block; /* number on its own line above the label */
+    font-size: 2rem; /* big number */
+    font-weight: 800; /* extra bold */
+    color: var(--blue); /* accent blue */
+}
+
+.stat small {
+    color: var(--muted); /* soft grey label */
+    font-size: 0.9rem; /* small text */
+}
+
+/* ==========================================================
+   TEE2C TRIBUTE CARD
+   ========================================================== */
+.tribute {
+    background: var(--ink); /* dark card so it stands apart */
+    color: #fff; /* white text */
+    border-radius: 20px; /* rounded corners */
+    padding: 22px 24px; /* space inside */
+    margin-bottom: 28px; /* space before the buttons */
+}
+
+.tribute h3 {
+    font-size: 1.1rem; /* title size */
+    color: var(--gold); /* gold title */
+    margin-bottom: 6px; /* small gap under the title */
+}
+
+.tribute p {
+    line-height: 1.6; /* line spacing */
+    color: #e2e8f0; /* soft off-white */
+}
+
+/* ==========================================================
+   BUTTONS
+   ========================================================== */
+.actions {
+    display: flex; /* buttons side by side */
+    flex-wrap: wrap; /* drop to a new line on narrow screens */
+    gap: 12px; /* space between buttons */
+}
+
+.btn {
+    display: inline-block; /* lets the link have padding like a button */
+    padding: 14px 26px; /* space inside the button */
+    border-radius: 999px; /* huge radius gives a pill shape */
+    font-weight: 800; /* extra bold text */
+    text-decoration: none; /* removes link underline */
+    transition: transform 0.15s; /* smooth hover movement */
+}
+
+.btn:hover {
+    transform: translateY(-2px); /* lifts the button slightly on hover */
+}
+
+.btn:focus-visible {
+    outline: 3px solid var(--gold); /* gold ring for keyboard users */
+    outline-offset: 3px; /* gap between button and ring */
+}
+
+.btn.primary {
+    background: var(--blue); /* solid blue button */
+    color: #fff; /* white text */
+}
+
+.btn.ghost {
+    border: 2px solid var(--ink); /* outline-only button */
+    color: var(--ink); /* dark text */
+}
+
+/* ==========================================================
+   SOCIAL LINKS
+   ========================================================== */
+.follow {
+    display: flex; /* label and icons in one row */
+    align-items: center; /* vertically centred */
+    justify-content: center;
+    gap: 12px; /* space between items */
+    margin-top: 32px; /* space above the divider */
+    padding-top: 24px; /* space under the divider */
+    border-top: 1px solid var(--line); /* thin grey divider */
+}
+
+.follow span {
+    color: var(--muted); /* grey "Follow us" text */
+    font-weight: 500; /* medium weight */
+}
+
+.follow a {
+    width: 44px; /* circle width */
+    height: 44px; /* circle height */
+    border-radius: 50%; /* turns the square into a circle */
+    background: #dbe3ee; /* light grey-blue circle */
+    display: grid; /* used only to centre the icon */
+    place-items: center; /* centres horizontally and vertically */
+    color: var(--muted); /* icon colour */
+    text-decoration: none; /* removes underline */
+    font-weight: 800; /* bold letter until you add real icons */
+}
+
+/* ==========================================================
+   MOBILE (screens 860px wide or less)
+   ========================================================== */
+@media (max-width: 860px) {
+    .aboutwrapper {
+        grid-template-columns: 1fr; /* one column: photo on top, story below */
+    }
+}
+
+/* ==========================================================
+   ACCESSIBILITY
+   ========================================================== */
+@media (prefers-reduced-motion: reduce) {
+    .btn {
+        transition: none; /* removes hover animation for people who turned animations off */
+    }
+}
+/* ==========================================================
+   SITE THEME: one warm palette for every section
+   Change a colour here and the whole site updates.
+   ========================================================== */
+:root {
+    --cream: #faf6ec; /* light section background */
+    --sand: #f1e9d6; /* alternate section background */
+    --card: #fffdf7; /* card background */
+    --border: #e4d8b8; /* card borders and dividers */
+    --brown: #9b642a; /* brand accent (same as your Book Now button) */
+    --ink: #1f1a14; /* main text */
+    --muted: #6b5f4d; /* secondary text */
+    --dark: #1c1712; /* footer background */
+}
+
+/* ----- ABOUT: switch from blue to the warm palette ----- */
+.aboutuspage {
+    --bg: var(--cream); /* section background */
+    --ink: #1f1a14; /* text colour */
+    --muted: #6b5f4d; /* label colour */
+    --blue: #9b642a; /* "blue" accent is now brand brown */
+    --gold: #d9a441; /* quote bar and tribute title */
+    --card: #fffdf7; /* stat boxes */
+    --line: #e4d8b8; /* divider line */
+    min-height: 0; /* height now comes from padding, not the screen */
+    padding: 90px 24px; /* same vertical spacing as other sections */
+}
+.aboutwrapper {
+    padding-top: 0; /* removes the old 100px top padding */
+    align-items: start; /* columns start at the top so .story's margin-top works */
+}
+
+/* ----- SECTION BACKGROUNDS AND HEIGHTS -----
+   Rhythm: dark hero > cream > sand > cream > sand > cream > dark footer.
+   Padding gives the height, so sections fit their content. */
+.bookingNjoining {
+    background: var(--sand);
+    min-height: 0;
+    padding: 90px 24px;
+}
+.more-content {
+    background: var(--cream);
+    min-height: 0;
+    padding: 90px 24px;
+}
+.whyus {
+    background: var(--sand);
+    min-height: 0;
+    padding: 90px 24px;
+}
+.contact {
+    background: var(--cream);
+    min-height: 0;
+    padding: 90px 24px;
+}
+.more-content .more-content-info {
+    padding-top: 0;
+} /* padding above is enough */
+
+/* ----- CUSTOMERS / BARBERS CARDS ----- */
+.bookingNjoining .containers {
+    max-width: 1100px; /* keeps the cards from stretching too wide */
+    margin: 0 auto; /* centres them */
+    padding-top: 0; /* section padding already covers this */
+    align-items: stretch; /* both cards get the same height */
+}
+.bookingNjoining .containers .container1,
+.bookingNjoining .containers .container2 {
+    flex: 1; /* equal widths */
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 40px 32px; /* fixes the invalid "30px 25px" padding-top */
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(60, 40, 10, 0.08); /* soft warm shadow */
+}
+.bookingNjoining .containers .container1 .booknow button,
+.bookingNjoining .containers .container2 .joinnow button {
+    background: var(--brown); /* main buttons use the brand colour */
+    border-color: var(--brown);
+}
+.bookingNjoining .containers .container1 .booknow a,
+.bookingNjoining .containers .container2 .joinnow a {
+    color: #fff;
+}
+
+/* ----- HOW IT WORKS CARDS ----- */
+.more-content .more-content-containers {
+    max-width: 1100px;
+    margin: 50px auto 0;
+    align-items: stretch; /* equal heights */
+}
+.more-content .more-content-containers .container1,
+.more-content .more-content-containers .container2,
+.more-content .more-content-containers .container3 {
+    flex: 1; /* equal widths */
+    padding: 32px 24px; /* container2 had a different padding before */
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(60, 40, 10, 0.08);
+}
+.more-content .more-content-containers .container1 i,
+.more-content .more-content-containers .container2 i,
+.more-content .more-content-containers .container3 i {
+    color: var(--brown); /* brand-coloured icons */
+}
+
+/* ----- WHY CHOOSE US: removes the layout hacks ----- */
+.whyus .whyuscontent {
+    transform: none; /* removes the -50px shift */
+    max-width: 1100px;
+    margin: 0 auto;
+    gap: 60px;
+}
+.whyus .whyuscontent .image {
+    flex: 1;
+}
+.whyus .whyuscontent .image img {
+    margin-top: 0;
+    width: 100%;
+} /* removes the 150px push */
+.whyus .whyuscontent .whyusinfo {
+    margin-top: 0;
+    flex: 1;
+}
+.whyus .whyuscontent .whyusinfo ul {
+    margin-top: 30px;
+}
+
+/* One rule for all three rows, so their icons and text line up */
+.whyus .whyuscontent .whyusinfo :is(.infobox1, .infobox2, .infobox3) {
+    margin-left: 0;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 16px;
+}
+.whyus .whyuscontent .whyusinfo :is(.infobox1, .infobox2, .infobox3) i {
+    margin-left: 0; /* removes the -40px and 40px offsets */
+    padding-top: 6px;
+    width: 32px; /* same icon column width on every row */
+    font-size: 26px;
+    color: var(--brown);
+}
+.whyus
+    .whyuscontent
+    .whyusinfo
+    :is(.infobox1, .infobox2, .infobox3)
+    :is(.info1, .info2, .info3)
+    span,
+.whyus .whyuscontent .whyusinfo :is(.infobox1, .infobox2, .infobox3) :is(.info1, .info2, .info3) p {
+    margin: 0; /* removes the different margins on each row */
+}
+.whyus .whyuscontent .whyusinfo :is(.infobox1, .infobox2, .infobox3):hover {
+    background: var(--card); /* the old hover colour barely showed */
+    border-radius: 10px;
+}
+
+/* ----- CONTACT ----- */
+.contact .info span {
+    margin-top: 0;
+}
+.contact .containers .contact-information {
+    flex-wrap: wrap; /* wraps instead of overflowing on small screens */
+    max-width: 1100px;
+    gap: 24px 40px; /* row gap and column gap */
+}
+.contact .containers .contact-information i {
+    color: var(--brown);
+}
+
+/* ----- FOOTER: dark, to close the page ----- */
+footer {
+    background: var(--dark);
+    color: #e9e1cf; /* default footer text */
+    min-height: 0;
+    padding: 40px 0;
+}
+footer a,
+footer .bottomdiv3 .content .listdiv a {
+    color: #e9e1cf;
+}
+footer a:hover {
+    color: #d9a441;
+} /* gold on hover */
+.bottomdiv1 #email {
+    color: #d9a441;
+} /* email in gold */
+footer hr {
+    border: none;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.15); /* subtle divider on dark */
+}
+
+/* ----- MOBILE: stack the cards ----- */
+@media (max-width: 860px) {
+    .bookingNjoining .containers,
+    .more-content .more-content-containers,
+    .whyus .whyuscontent {
+        flex-direction: column;
+    }
+    footer .bottomdivs {
+        gap: 2rem;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0 24px;
+    }
+}
+/* ==========================================================
+   CUSTOMERS / BARBERS SECTION
+   ========================================================== */
+
+/* Colours swapped: the section takes the old card colour,
+   and the cards take the old section colour */
+.bookingNjoining {
+    background: #fffdf7; /* section background (was the card colour) */
+}
+
+.bookingNjoining .containers .container1,
+.bookingNjoining .containers .container2 {
+    background: #f1e9d6; /* card background (was the section colour) */
+    border: 1px solid #e4d8b8; /* soft border */
+
+    /* Stack the content in a column so we can control alignment */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* centres everything horizontally */
+    text-align: center;
+}
+
+/* The barbers card wraps its content in an extra .info2 div.
+   display: contents makes that wrapper "disappear" so both cards
+   have the same structure: label, title, text, button. */
+.bookingNjoining .containers .container2 .info2 {
+    display: contents;
+}
+
+/* Hide the manual line breaks so text wraps naturally */
+.bookingNjoining .containers br {
+    display: none;
+}
+
+/* 1. Small label ("For Customers" / "For Barbers"), same style on both */
+.bookingNjoining .containers #customers,
+.bookingNjoining .containers #barbers {
+    display: block;
+    padding: 0;
+    margin-bottom: 14px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* 2. Big title, same size and same reserved height on both cards */
+.bookingNjoining .containers #info {
+    display: block;
+    padding: 0;
+    font-size: 34px;
+    line-height: 1.2;
+    min-height: 2.4em; /* reserves exactly two lines, so the text below starts at the same height */
+    text-wrap: balance; /* splits the lines evenly, so no lonely arrow on its own line */
+}
+
+/* 3. Description text, same style on both. flex: 1 makes it take
+   the spare space, which pushes both buttons to the bottom */
+.bookingNjoining .containers .container1 p,
+.bookingNjoining .containers .container2 p {
+    flex: 1;
+    margin: 0;
+    padding: 16px 0 28px;
+    max-width: 36ch; /* keeps lines a comfortable width */
+    font-size: 19px;
+    line-height: 1.5;
+}
+
+/* 4. Buttons: same position, same size, using the beige colour */
+.bookingNjoining .containers .container1 .booknow,
+.bookingNjoining .containers .container2 .joinnow {
+    padding: 0;
+    margin-top: auto; /* sticks the button to the bottom of the card */
+}
+
+.bookingNjoining .containers .container1 .booknow button,
+.bookingNjoining .containers .container2 .joinnow button {
+    background: #f1e9d6; /* the beige colour */
+    border: 1.5px solid #9b642a; /* brown outline so it shows on the beige card */
+    border-radius: 10px;
+    padding: 12px 24px;
+    min-width: 230px; /* both buttons get the same width */
+}
+
+.bookingNjoining .containers .container1 .booknow a,
+.bookingNjoining .containers .container2 .joinnow a {
+    color: #1f1a14; /* dark text */
+    font-weight: 600;
+}
+
+/* Hover: fills with brand brown, text turns white */
+.bookingNjoining .containers .container1 .booknow button:hover,
+.bookingNjoining .containers .container2 .joinnow button:hover {
+    background: #9b642a;
+}
+.bookingNjoining .containers .container1 .booknow button:hover a,
+.bookingNjoining .containers .container2 .joinnow button:hover a {
+    color: #fff;
+}
+/* ==========================================================
+   WHY CHOOSE US: one-line heading + photo matching the list
+   ========================================================== */
+
+/* Turn the content into a 2-column grid */
+.whyus .whyuscontent {
+    display: grid; /* grid instead of flex */
+    grid-template-columns: 1fr 1fr; /* list on the left, photo on the right */
+    column-gap: 60px; /* space between the list and the photo */
+    row-gap: 30px; /* space between the heading and the list/photo row */
+    align-items: stretch; /* list and photo get the same height */
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* "display: contents" makes the .whyusinfo wrapper disappear, so its children
+   (the heading and the list) become direct grid items next to the photo */
+.whyus .whyuscontent .whyusinfo {
+    display: contents;
+}
+
+/* Heading: spans both columns and stays on one line */
+.whyus .whyuscontent .whyusinfo #why {
+    grid-column: 1 / -1; /* stretches across both columns */
+    display: block; /* so the margins work (spans are inline by default) */
+    margin: 0;
+    padding: 0;
+    font-size: clamp(1.8rem, 4vw, 3rem); /* shrinks on small screens so it still fits */
+    white-space: nowrap; /* keeps it on one line */
+}
+
+/* List: left column, second row */
+.whyus .whyuscontent .whyusinfo ul {
+    grid-column: 1;
+    grid-row: 2;
+    margin-top: 0; /* top of the list lines up with the top of the photo */
+}
+
+/* Photo: right column, same row as the list */
+.whyus .whyuscontent .image {
+    grid-column: 2;
+    grid-row: 2;
+    position: relative; /* lets the image fill this box */
+    min-height: 320px; /* safety minimum if the list is short */
+}
+
+.whyus .whyuscontent .image img {
+    position: absolute; /* image fills the whole box... */
+    inset: 0; /* ...from edge to edge */
+    width: 100%;
+    height: 100%; /* so its height always matches the list */
+    object-fit: cover; /* crops instead of stretching */
+    border-radius: 20px;
+    margin: 0;
+}
+
+/* First item: remove the extra top gap so its top lines up with the photo */
+.whyus .whyuscontent .whyusinfo .infobox1 {
+    margin-top: 0;
+}
+
+/* Mobile: single column, photo goes under the list */
+@media (max-width: 860px) {
+    .whyus .whyuscontent {
+        grid-template-columns: 1fr;
+    }
+    .whyus .whyuscontent .whyusinfo #why {
+        white-space: normal; /* lets the heading wrap on phones */
+    }
+    .whyus .whyuscontent .whyusinfo ul,
+    .whyus .whyuscontent .image {
+        grid-column: 1;
+        grid-row: auto;
+    }
+    .whyus .whyuscontent .image {
+        height: 320px; /* gives the photo a height when stacked */
+    }
+}
+/* ==========================================================
+   CONTACT: four items on one row + hover highlight
+   ========================================================== */
+
+/* Four equal columns, so Location sits on the same line as the others */
+.contact .containers .contact-information {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* four equal columns */
+    gap: 16px; /* space between the items */
+    width: 100%;
+    max-width: 1200px; /* wide enough for all four */
+    margin: 20px auto 0;
+    padding: 0 24px;
+}
+
+/* Every item gets the same box, so they match in size and alignment */
+.contact .containers .contact-information .email,
+.contact .containers .contact-information .whatsapp,
+.contact .containers .contact-information .operating-hours,
+.contact .containers .contact-information .location {
+    display: flex;
+    align-items: flex-start; /* icon lines up with the first line of text */
+    justify-content: flex-start;
+    gap: 14px;
+    margin-top: 0; /* removes the old 20px, which misaligned rows */
+    padding: 20px; /* space inside, so the highlight has room */
+    border: 1px solid transparent; /* invisible border, so nothing jumps on hover */
+    border-radius: 14px;
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+/* Hover highlight */
+.contact .containers .contact-information .email:hover,
+.contact .containers .contact-information .whatsapp:hover,
+.contact .containers .contact-information .operating-hours:hover,
+.contact .containers .contact-information .location:hover {
+    background: #fffdf7; /* lighter card colour */
+    border-color: #e4d8b8; /* soft border appears */
+    transform: translateY(-3px); /* lifts slightly */
+    box-shadow: 0 8px 20px rgba(60, 40, 10, 0.1);
+}
+
+/* Icons: fixed width so the text starts at the same spot in every item */
+.contact .containers .contact-information i {
+    width: 24px;
+    margin-top: 4px;
+    font-size: 20px;
+    text-align: center;
+    color: #9b642a;
+}
+
+/* Let long text (email, hours) wrap inside its box instead of overflowing */
+.contact .containers .contact-information p {
+    overflow-wrap: anywhere;
+}
+
+/* Tidy the intro text: centred, with natural wrapping */
+.contact .info p {
+    text-align: center;
+    max-width: 55ch;
+}
+.contact .info br {
+    display: none;
+}
+
+/* Smaller screens: 2 columns, then 1 */
+@media (max-width: 1000px) {
+    .contact .containers .contact-information {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    .contact .containers .contact-information {
+        grid-template-columns: 1fr;
+    }
+}
+/* ==========================================================
+   FOOTER LINKS: same gold hover on both columns
+   ========================================================== */
+
+/* Same selector pattern for both columns, so neither outranks the other */
+footer .bottomdiv2 .content .listdiv a,
+footer .bottomdiv3 .content .listdiv a {
+    color: #e9e1cf; /* normal link colour */
+    transition: color 0.2s ease; /* smooth colour change */
+}
+
+footer .bottomdiv2 .content .listdiv a:hover,
+footer .bottomdiv3 .content .listdiv a:hover {
+    color: #d9a441; /* gold on hover */
+}
+
+/* Keyboard focus gets the same gold */
+footer .bottomdiv2 .content .listdiv a:focus-visible,
+footer .bottomdiv3 .content .listdiv a:focus-visible {
+    color: #d9a441;
+    outline: 2px solid #d9a441;
+    outline-offset: 3px;
+}
+
+/* Line up "For Barbers" with "For Customers".
+   This replaces the old margin-top: 70px and top: -50px workaround. */
+footer .bottomdivs {
+    align-items: flex-start; /* both columns start at the same height */
+}
+footer .bottomdiv3 .content .listdiv {
+    margin-top: 20px; /* same gap as the Customers list */
+}
+footer .bottomdiv3 .content .listdiv a {
+    position: static; /* cancels the old top: -50px nudge */
+}
+.FAQs {
+    background: #f1e9d6;
+    padding: 90px 24px;
+    scroll-margin-top: 90px;
+}
+.FAQ-Wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.FAQs h2 {
+    font-family: 'JAKARTA';
+    font-weight: 800;
+    font-size: clamp(1.8rem, 4vw, 2.6rem); /* responsive heading size */
+    text-align: center;
+    color: #1f1a14;
+}
+.FAQs .FAQ-Intro {
+    font-family: 'JAKARTA';
+    text-align: center;
+    color: #6b5f4d;
+    margin: 10px 0 36px;
+    font-size: 1.1rem;
+}
+.FAQ-Item {
+    background: #fffdf7;
+    border: 1px solid #e4d8b8;
+    border-radius: 14px;
+    margin-bottom: 12px;
+    transition:
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+.FAQ-Item:hover {
+    box-shadow: 0 8px 20px rgba(60, 40, 10, 0.1);
+}
+.FAQ-Item[open] {
+    border-color: #9b642a;
+}
+.FAQ-Item summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 24px;
+    font-family: 'JAKARTA';
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #1f1a14;
+    cursor: pointer;
+    list-style: none;
+}
+.FAQ-Item summary::after {
+    content: '+';
+    flex-shrink: 0;
+    font-size: 1.6rem;
+    line-height: 1;
+    color: black;
+    transition: transform 0.25s ease;
+}
+.faq-item summary::after {
+    content: '+';
+    flex-shrink: 0; /* stops the icon being squashed on long questions */
+    font-size: 1.6rem;
+    line-height: 1;
+    color: #9b642a; /* brand brown */
+    transition: transform 0.25s ease;
+}
+.FAQ-Item[open] summary::after {
+    content: '-';
+}
+.FAQ-Item summary:focus-visible {
+    outline: 3px solid #d9a441;
+    outline-offset: 3px;
+    border-radius: 14px;
+}
+.FAQ-Item p {
+    padding: 0 24px 22px;
+    font-family: 'JAKARTA';
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #4a4238;
+}
+html {
+    scroll-behavior: smooth;
+}
+footer {
+    scroll-behavior: smooth;
+}
+.aboutuspage,
+.faqs,
+.contact {
+    scroll-margin-top: 100px; /* keeps each heading clear of the fixed navbar */
+}
