@@ -1,0 +1,125 @@
+@font-face {
+    font-family: 'JAKARTA';
+    src: url('fonts/PlusJakartaSans-VariableFont_wght.ttf') format('truetype');
+    font-weight: 200 800;
+}
+.loginpage {
+    background: rgb(248, 245, 232);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: 'JAKARTA';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.wrapper p {
+    text-align: center;
+}
+.wrapper h1 {
+    top: 20%;
+    transform: translateY(-20%);
+    text-align: center;
+}
+.wrapper img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 40px;
+}
+
+.signup-input {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+}
+.signup-input input {
+    height: 15px;
+    width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+}
+.signup-input #createaccount {
+    color: white;
+}
+
+.singup-input #emailaddress,
+.signup-input #password {
+    align-items: flex-start;
+    font-family: 'JAKARTA';
+    font-size: 20px;
+    border: none;
+}
+.signup-input #createaccount {
+    text-decoration: none;
+    font-family: 'JAKARTA';
+}
+.signup-input input[type='email']:hover {
+    border-color: #e9b900;
+    outline: 2px solid #e9b900;
+    outline-offset: 2px;
+}
+.signup-input input[type='password']:hover {
+    border-color: #e9b900;
+    outline: 2px solid #e9b900;
+    outline-offset: 2px;
+}
+
+.termsandservice {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.termsandservice label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    text-wrap: nowrap;
+    font-size: 15px;
+}
+
+.termsandservice a {
+    align-items: flex-end;
+    text-decoration: none;
+    color: black;
+}
+.termsandservice a:hover {
+    text-decoration: underline;
+}
+.signup-input button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(155, 100, 42);
+    color: white;
+    margin-top: 30px;
+    border-radius: 15px;
+    padding: 15px 100px;
+    gap: 20px;
+    border: none;
+    width: 100%;
+}
+.signup-input #signin {
+    font-size: 15px;
+}
+.signup-input .alternative {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 30px;
+}
+.signup-input .alternative a {
+    color: black;
+}
+.signup-input .alternative a:hover {
+    text-decoration: underline;
+}

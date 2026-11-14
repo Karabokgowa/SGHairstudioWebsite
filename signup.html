@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Sign Up</title>
+        <script src="main.js" defer type="module"></script>
+        <link rel="stylesheet" href="signupstyle.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        />
+    </head>
+    <body>
+        <section class="loginpage">
+            <div class="wrapper">
+                <img src="images/sg-logo-mark.svg" alt="SGHairstudio logo" />
+                <form action="">
+                    <h1>Create Your Account</h1>
+                    <p>Sign up to book and manage your appointments</p>
+
+                    <div class="signup-input">
+                        <span id="fullname">Full Name</span>
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="Your full name"
+                            required
+                        />
+                        <br />
+                        <span id="email">Email Address</span>
+                        <input
+                            type="email"
+                            id="emailaddress"
+                            name="email"
+                            placeholder="youremail@gmail.com"
+                            required
+                        />
+                        <br />
+                        <span id="createpassword">Enter Password</span>
+                        <input
+                            type="password"
+                            id="createpassword"
+                            name="createpassword"
+                            placeholder="Create a password"
+                            required
+                        />
+                        <br />
+                        <span id="confirmpassword">Confirm Password</span>
+                        <input
+                            type="password"
+                            id="confirmpassword"
+                            name="confirmpassword"
+                            placeholder="Re-enter password"
+                            required
+                        />
+                        <br />
+                        <div class="termsandservice">
+                            <label>
+                                <input type="checkbox" id="checkbox" />
+                                I agree to the
+                                <a href="#">Terms of Service</a>
+                                and
+                                <a href="#">Privacy Policy</a>
+                            </label>
+                        </div>
+                        <button>
+                            <a href="#" id="createaccount">Create Account</a>
+                            <i class="fa-solid fa-arrow-right-long"></i>
+                        </button>
+                        <div class="alternative">
+                            <p>Already have an account?</p>
+                            <a href="login.html">Sign in here</a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </body>
+</html>

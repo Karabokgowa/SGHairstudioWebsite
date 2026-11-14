@@ -1,0 +1,42 @@
+@font-face {
+    font-family: 'JAKARTA';
+    src: url('fonts/PlusJakartaSans-VariableFont_wght.ttf') format('truetype');
+    font-weight: 200 800;
+}
+
+.bookhaircutpage {
+    --cream: #faf6ec;
+    --card: #fffdf7;
+    --border: #e4d8b8;
+    --brown: #9b642a;
+    --ink: #1f1a14;
+    --muted: #6b5f4d;
+
+    margin: 0;
+    padding: 40px;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'JAKARTA';
+    padding: 40px 200px;
+}
+.bookhaircutpage h1,
+.bookhaircutpage p {
+    text-align: center;
+}
+.bookhaircutpage p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+.haircutsgrid {
+    background: purple;
+    display: grid;
+    align-items: center;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+}
+.haircutsgrid img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    display: block;
+}
