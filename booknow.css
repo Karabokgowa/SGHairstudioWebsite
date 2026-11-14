@@ -28,15 +28,37 @@
     margin-bottom: 20px;
 }
 .haircutsgrid {
-    background: purple;
     display: grid;
     align-items: center;
     grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-    gap: 24px;
+    gap: 20px;
+    border-radius: 15px;
 }
-.haircutsgrid img {
+.haircutcard img {
     width: 100%;
     aspect-ratio: 4/3;
     object-fit: cover;
     display: block;
+    margin-bottom: 5px;
+}
+.haircutcard {
+    border-radius: 18px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+.haircutcard h3 {
+    margin-top: 5px;
+}
+.cardcontent {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.cardcontent .btn {
+    padding: 8px 16px;
+    text-decoration: none;
+    background-color: #e4d8b8;
+    border-radius: 10px;
+    color: black;
 }
