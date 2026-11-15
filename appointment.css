@@ -1,0 +1,332 @@
+@font-face {
+    font-family: 'JAKARTA';
+    src: url('fonts/PlusJakartaSans-VariableFont_wght.ttf') format('truetype');
+    font-weight: 200 800;
+}
+* {
+    font-family: 'JAKARTA';
+}
+.top {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.top img {
+    height: 40px;
+    width: 40px;
+}
+.top span {
+    justify-content: center;
+    font-size: 25px;
+    font-weight: 800;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.links {
+    gap: 6px;
+}
+
+.links a {
+    background: #9b642a;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 6px 12px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+hr {
+    width: 95%;
+    color: #9b642a;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.calendar-section {
+    display: flex;
+    justify-content: center;
+    padding: 30px 20px;
+    background: #faf6ec;
+}
+
+.calendar-card {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 25px;
+    background: #fffdf7;
+    border: 1px solid #e4d8b8;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(50, 35, 15, 0.08);
+}
+.calendar-dates .empty {
+    aspect-ratio: 1 / 1;
+}
+
+/* Calendar heading */
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.calendar-header h2 {
+    font-family: 'JAKARTA', sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    color: #1f1a14;
+}
+
+.month-arrow {
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background: #f2ead8;
+    color: #76502d;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Weekday headings */
+
+.calendar-weekdays,
+.calendar-dates {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 9px;
+}
+
+.calendar-weekdays {
+    margin-bottom: 12px;
+}
+
+.calendar-weekdays span {
+    text-align: center;
+    font-family: 'JAKARTA', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: #9b642a;
+}
+
+/* Calendar dates */
+
+.calendar-day {
+    aspect-ratio: 1 / 1;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    background: #f5efdf;
+    color: #29231c;
+    font-family: 'JAKARTA', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* Hover effect */
+
+.calendar-day:not(:disabled):hover {
+    background: #e5d6b3;
+    border-color: #c4a875;
+}
+
+/* Selected date */
+
+.calendar-day.selected {
+    background: #9b642a;
+    color: white;
+    border-color: #9b642a;
+}
+
+/* Unavailable dates */
+
+.calendar-day.unavailable {
+    background: #eeeae2;
+    color: #b7b0a5;
+    text-decoration: line-through;
+    cursor: not-allowed;
+}
+
+/* Calendar legend */
+
+.calendar-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 25px;
+    padding-top: 18px;
+    border-top: 1px solid #e4d8b8;
+}
+
+.calendar-legend span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-family: 'JAKARTA', sans-serif;
+    font-size: 11px;
+    color: #665747;
+}
+
+.calendar-legend i {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.available-dot {
+    background: #e5d6b3;
+}
+
+.unavailable-dot {
+    background: #b7b0a5;
+}
+
+.selected-dot {
+    background: #9b642a;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    align-items: stretch;
+    gap: 25px;
+    width: 100%;
+}
+.haircutcard img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 5px;
+}
+.haircutcard {
+    border-radius: 18px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+.haircutcard h3 {
+    margin-top: 5px;
+}
+.firstsection {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+.haircutcard {
+    background: #fffdf7;
+    border: 1px solid #e4d8b8;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(50, 35, 15, 0.08);
+    overflow: hidden;
+}
+
+.haircutcard h3 {
+    padding: 15px;
+    margin: 0;
+    color: #1f1a14;
+    font-size: 16px;
+}
+
+.haircutcard img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.cardcontent {
+    padding: 15px;
+}
+
+.haircutname {
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.cardcontent h3 {
+    padding: 8px 0;
+    font-size: 20px;
+    color: #9b642a;
+}
+
+.btn {
+    display: inline-block;
+    background: #9b642a;
+    color: white;
+    padding: 9px 18px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+.secondsection {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.detailswrapper {
+    background: #fffdf7;
+    border: 1px solid #e4d8b8;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(50, 35, 15, 0.06);
+}
+
+.detailswrapper h3 {
+    font-size: 21px;
+    margin-top: 0;
+    color: #1f1a14;
+}
+
+.adddetails {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 20px;
+}
+
+.adddetails label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #66513a;
+}
+
+.adddetails input,
+.adddetails textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #e4d8b8;
+    border-radius: 8px;
+    background: #faf6ec;
+    font-size: 14px;
+    outline: none;
+}
+
+.adddetails input:focus,
+.adddetails textarea:focus {
+    border-color: #9b642a;
+}
+
+.adddetails textarea {
+    resize: vertical;
+}
+
+.confirm-btn {
+    grid-column: 1 / -1;
+    padding: 13px;
+    background: #9b642a;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
