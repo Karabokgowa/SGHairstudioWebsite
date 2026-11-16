@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Appointment</title>
         <link rel="stylesheet" href="appointment.css" />
+        <script src="appointment.js" defer></script>
     </head>
     <body class="appointment">
         <header>
@@ -26,11 +27,11 @@
                 <div class="haircutcard">
                     <h3>You chose this hairstyle</h3>
 
-                    <img src="images/chiskop.jpeg" alt="Chiskop haircut" />
+                    <img id="selected-img" src="" alt="" />
 
                     <div class="cardcontent">
-                        <span class="haircutname">Chiskop</span>
-                        <h3>R20</h3>
+                        <span class="haircutname" id="selected-name"></span>
+                        <h3 id="selected-price"></h3>
                         <a href="booknow.html" class="btn">Change haircut</a>
                     </div>
                 </div>
