@@ -246,3 +246,30 @@
     flex-direction: column;
     gap: 20px;
 }
+/* Add to the bottom of barberdashboard.css (skip anything you already added) */
+.rowactions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.rowbtn {
+    padding: 5px 12px;
+    border: 1px solid #9b642a;
+    border-radius: 8px;
+    background: transparent;
+    color: #9b642a;
+    font-family: 'JAKARTA', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+.rowbtn:hover:not(:disabled) {
+    background: #9b642a;
+    color: white;
+}
+.rowbtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

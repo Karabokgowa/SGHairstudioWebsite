@@ -11,7 +11,9 @@
         />
         <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
         <link rel="stylesheet" href="barberdashboard.css" />
-        <link href="https://unpkg.com" rel="stylesheet" />
+        
+        <script type="module" src="dashboard.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
     </head>
     <body class="barberdashboard">
         <aside class="dashsidebar">
@@ -24,14 +26,7 @@
                     <i class="fa-solid fa-table-columns"></i>
                     <span>Dashboard</span>
                 </a>
-                <a href="#">
-                    <i class="fa-regular fa-calendar"></i>
-                    <span>My bookings</span>
-                </a>
-                <a href="#">
-                    <i class="fa-regular fa-user"></i>
-                    <span>Profile</span>
-                </a>
+                
             </nav>
 
             <a class="dash-logout" href="login.html">
@@ -51,25 +46,20 @@
             <section class="dashcardnext">
                 <div class="card-row">
                     <span class="next-appointment">Next Appointment</span>
-                    <span class="confirmed success">Confirmed</span>
+                    <span class="confirmed success" id="nextStatus">Confirmed</span>
                 </div>
-                <h2>Fade</h2>
-                <p>With Karabo Kgowa, Saturday 14 November at 10:30</p>
-                <div class="card-actions">
-                    <a class="dashbutton" href="#">Reschedule</a>
-                    <a class="dashbutton" href="#">Cancel</a>
-                    <a class="dashbutton" href="https://maps.app.goo.gl/Y4bfTq51n4mpq15u7">
-                        Directions
-                    </a>
+                <h2 id="nextTitle">Fade</h2>
+                <p id="nextInfo">With Karabo Kgowa, Saturday 14 November at 10:30</p>
+              
                 </div>
             </section>
 
             <section class="lastdashcard dashrow">
                 <div class="firstrow dashrow">
                     <h3>Recent Bookings</h3>
-                    <a href="#" class="dashlink">View All</a>
+                   
                 </div>
-                <ul class="bookingslist">
+                <ul class="bookingslist" id="bookingsList">
                     <li>
                         <div class="list">
                             <strong>Mohawk</strong>

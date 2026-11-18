@@ -330,3 +330,53 @@ hr {
     font-weight: 700;
     cursor: pointer;
 }
+/* Add to the bottom of your appointment page CSS */
+.timeslots {
+    margin-top: 25px;
+    padding-top: 18px;
+    border-top: 1px solid #e4d8b8;
+}
+.timeslots[hidden] {
+    display: none;
+}
+
+.timeslots-title {
+    margin: 0 0 12px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #1f1a14;
+}
+
+.timeslot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+    gap: 8px;
+}
+
+.timeslot {
+    padding: 10px 0;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    background: #f5efdf;
+    color: #29231c;
+    font-family: 'JAKARTA', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+.timeslot:not(:disabled):hover {
+    background: #e5d6b3;
+    border-color: #c4a875;
+}
+.timeslot.selected {
+    background: #9b642a;
+    color: white;
+    border-color: #9b642a;
+}
+.timeslot.unavailable {
+    background: #eeeae2;
+    color: #b7b0a5;
+    text-decoration: line-through;
+    cursor: not-allowed;
+}

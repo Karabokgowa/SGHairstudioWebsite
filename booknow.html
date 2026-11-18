@@ -119,3 +119,18 @@
         </div>
     </body>
 </html>
+<script>
+    // Add at the bottom of booknow.js (or in a <script> in booknow.html).
+    // Remembers which haircut was clicked so the appointment page can save it.
+    document.querySelectorAll('.haircutcard .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+            const card = btn.closest('.haircutcard');
+            try {
+                localStorage.setItem(
+                    'selectedHaircut',
+                    JSON.stringify({ name: card.dataset.name, price: Number(card.dataset.price) }),
+                );
+            } catch (_) {}
+        });
+    });
+</script>
