@@ -14,7 +14,7 @@ import {
 const EMAILJS = {
     publicKey: 'esedaJwZrDbnLaTXw',
     serviceId: 'service_2eal10i',
-    templateId: 'template_v4h2t6i',
+    templateId: 'template_y1xvz67',
 };
 // ----------------------------------------------------------------------------
 
