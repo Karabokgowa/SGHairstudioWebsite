@@ -1931,3 +1931,348 @@ footer {
     opacity: 1;
     transform: scale(1);
 }
+/* ==========================================================
+   RESPONSIVE: paste at the very BOTTOM of style.css
+   (it must come last so it can override the desktop rules)
+   ========================================================== */
+
+/* ----- Stops the slide-in animations (translateX ±60px)
+   from creating a sideways scrollbar on phones ----- */
+html {
+    overflow-x: clip;
+}
+body {
+    overflow-x: hidden;
+}
+
+/* ----- Hamburger button: hidden on desktop ----- */
+.hero .navbar .menu-toggle {
+    display: none;
+}
+
+/* ==========================================================
+   TABLET (1000px and below)
+   ========================================================== */
+@media (max-width: 1000px) {
+    footer .bottomdivs {
+        gap: 4rem;
+    }
+    .hero .navbar {
+        width: 90%;
+    }
+    .navlinks {
+        transform: none; /* the -100px nudge only suits wide screens */
+        gap: 1rem;
+    }
+    .hero .navdetails {
+        gap: 1rem;
+    }
+}
+
+/* ==========================================================
+   MOBILE NAV + LAYOUT (860px and below)
+   ========================================================== */
+@media (max-width: 860px) {
+    /* ----- Navbar becomes logo + hamburger; menu drops down ----- */
+    .hero .navbar {
+        width: 92%;
+        padding: 12px 16px;
+        margin-top: 12px;
+    }
+    .hero .navdiv {
+        flex-wrap: wrap;
+        margin-left: 0;
+        font-size: 16px;
+    }
+    .hero .logo a {
+        font-size: 22px;
+        gap: 8px;
+    }
+    .hero .logo img {
+        height: 32px;
+        width: 32px;
+    }
+    .hero .navbar .menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 8px 12px;
+        font-size: 18px;
+        cursor: pointer;
+    }
+    .hero .navbar .menu-toggle i {
+        margin-right: 0;
+    }
+
+    /* Menu is hidden until the button adds .open to the navbar */
+    .hero .navdetails {
+        display: none;
+        flex-basis: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        padding-top: 14px;
+        max-height: calc(100vh - 110px); /* tall menus scroll instead of running off screen */
+        overflow-y: auto;
+    }
+    .hero .navbar.open .navdetails {
+        display: flex;
+    }
+    .hero .navdetails .navlinks {
+        flex-direction: column;
+        gap: 0;
+        transform: none;
+    }
+    .hero .navlinks li {
+        display: block;
+        padding: 12px 4px;
+        border-bottom: 1px solid rgb(235, 230, 220);
+    }
+    .hero ul .navbuttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .hero .navbuttons button {
+        width: 100%;
+        padding: 10px 16px;
+    }
+
+    /* ----- Hero ----- */
+    .hero .hero-content {
+        padding: 110px 16px 56px;
+    }
+    .hero .hero-content .hero-text {
+        font-size: clamp(26px, 7vw, 44px);
+        padding-top: 32px;
+    }
+    .hero .hero-content .hero-text span,
+    .hero .hero-content .hero-text span #red {
+        font-size: clamp(28px, 8vw, 52px);
+    }
+    .hero .info h1 {
+        font-size: 20px;
+    }
+    .hero .info p {
+        font-size: 16px;
+    }
+    .hero .info p br {
+        display: none; /* lets the text wrap naturally */
+    }
+    .hero .divbuttons {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .hero .divbuttons span {
+        font-size: 16px;
+    }
+    .hero .functionbuttons {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    /* ----- Section spacing ----- */
+    .aboutuspage,
+    .bookingNjoining,
+    .more-content,
+    .whyus,
+    .contact,
+    .FAQs {
+        padding: 64px 16px;
+    }
+
+    /* ----- About ----- */
+    .aboutwrapper {
+        gap: 32px;
+    }
+    .aboutuspage .container1 span {
+        white-space: normal; /* the desktop nowrap would overflow a phone */
+    }
+    .aboutuspage .container1 img {
+        aspect-ratio: 4 / 3;
+        margin-top: 24px;
+    }
+    .story {
+        margin-top: 0; /* the big desktop offset isn't needed when stacked */
+        font-size: 1.05rem;
+    }
+    .quote {
+        font-size: 1.25rem;
+    }
+
+    /* ----- Customers / Barbers cards ----- */
+    .bookingNjoining .containers {
+        flex-direction: column;
+        gap: 24px;
+    }
+    .bookingNjoining .containers .container1,
+    .bookingNjoining .containers .container2 {
+        flex: none;
+        padding: 32px 20px;
+    }
+    .bookingNjoining .containers #info {
+        font-size: clamp(24px, 6vw, 34px);
+        min-height: 0; /* the reserved two lines only make sense side by side */
+    }
+    .bookingNjoining .containers .container1 p,
+    .bookingNjoining .containers .container2 p {
+        font-size: 17px;
+        flex: none;
+    }
+    .bookingNjoining .containers .container1 .booknow button,
+    .bookingNjoining .containers .container2 .joinnow button {
+        min-width: 0;
+        width: 100%;
+    }
+
+    /* ----- How it works ----- */
+    .more-content .more-content-info span {
+        font-size: clamp(1.8rem, 6vw, 3rem);
+    }
+    .more-content .more-content-info p {
+        font-size: 1.05rem;
+    }
+    .more-content .more-content-info p br,
+    .more-content .more-content-containers p br {
+        display: none;
+    }
+    .more-content .more-content-containers {
+        flex-direction: column;
+        margin-top: 32px;
+    }
+
+    /* ----- Why choose us ----- */
+    .whyus .whyuscontent {
+        row-gap: 24px;
+    }
+    .whyus .whyuscontent .whyusinfo #why {
+        font-size: clamp(1.6rem, 6vw, 2.4rem);
+    }
+
+    /* ----- Contact ----- */
+    .contact .info span {
+        font-size: clamp(2rem, 8vw, 3rem);
+    }
+    .contact .info p br {
+        display: none;
+    }
+    .contact .containers .contact-information {
+        padding: 0;
+    }
+
+    /* ----- Footer ----- */
+    footer .bottomdivs {
+        margin: 32px 0;
+    }
+    footer .footerdiv {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        margin-top: 24px;
+        padding: 0 24px;
+    }
+    footer .footerdiv .divdetails {
+        margin-left: 0;
+        flex-wrap: wrap;
+        gap: 12px 24px;
+    }
+    footer .footerdiv span {
+        margin-right: 0;
+        text-align: left;
+    }
+
+    /* ----- Login page ----- */
+    .loginpage {
+        padding: 24px 16px;
+    }
+    .wrapper {
+        width: 100%;
+        max-width: 420px;
+    }
+    .wrapper .google {
+        padding: 15px 24px;
+        width: 100%;
+    }
+    .login-input {
+        width: 100%;
+    }
+    .login-input button {
+        padding: 15px 24px;
+    }
+    .login-input .alternative {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+}
+
+/* ==========================================================
+   SMALL PHONES (600px and below)
+   ========================================================== */
+@media (max-width: 600px) {
+    .hero .hero-content .live-badge span {
+        font-size: 13px;
+    }
+    .hero .functionbuttons .booknow,
+    .hero .functionbuttons .joinnow {
+        width: 100%;
+    }
+    .hero .functionbuttons button {
+        width: 100%;
+    }
+
+    .stats {
+        gap: 8px;
+    }
+    .stat {
+        padding: 14px 10px;
+    }
+    .stat b {
+        font-size: 1.4rem;
+    }
+    .stat small {
+        font-size: 0.8rem;
+    }
+    .tribute {
+        padding: 18px;
+    }
+    .actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .FAQ-Item summary {
+        padding: 16px 18px;
+        font-size: 1rem;
+    }
+    .FAQ-Item p {
+        padding: 0 18px 18px;
+        font-size: 1rem;
+    }
+    .FAQs .FAQ-Intro {
+        font-size: 1rem;
+    }
+
+    .whyus .whyuscontent .image {
+        height: 260px;
+    }
+    .whyus .whyuscontent .whyusinfo :is(.infobox1, .infobox2, .infobox3) {
+        padding: 8px 0;
+    }
+}
+
+/* ==========================================================
+   ACCESSIBILITY: no slide-in animations if the person turned
+   motion off in their device settings
+   ========================================================== */
+@media (prefers-reduced-motion: reduce) {
+    .reveal,
+    .reveal-left,
+    .reveal-right,
+    .reveal-zoom {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+    html {
+        scroll-behavior: auto;
+    }
+}

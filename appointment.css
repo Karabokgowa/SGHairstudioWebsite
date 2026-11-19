@@ -380,3 +380,69 @@ hr {
     text-decoration: line-through;
     cursor: not-allowed;
 }
+@media (max-width: 860px) {
+    .row {
+        grid-template-columns: 1fr; /* haircut card on top, calendar below */
+    }
+    .haircutcard img {
+        height: auto;
+        aspect-ratio: 16 / 9; /* a fixed 220px is too tall when the card is full width */
+    }
+    .adddetails {
+        grid-template-columns: 1fr; /* labels and inputs stack instead of sitting side by side */
+        gap: 8px;
+    }
+    .adddetails label:not(:first-child) {
+        margin-top: 8px;
+    }
+}
+
+@media (max-width: 600px) {
+    .top {
+        margin-bottom: 16px;
+        gap: 8px;
+    }
+    .top img {
+        height: 32px;
+        width: 32px;
+    }
+    .top span {
+        font-size: 18px;
+    }
+    .links {
+        display: flex;
+        gap: 6px;
+    }
+    .links a {
+        font-size: 13px;
+        padding: 6px 10px;
+        white-space: nowrap;
+    }
+
+    .firstsection,
+    .secondsection {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    /* Calendar: the 25px padding and 9px gaps leave cells only ~26px wide at 320px */
+    .calendar-card {
+        padding: 14px;
+    }
+    .calendar-weekdays,
+    .calendar-dates {
+        gap: 4px;
+    }
+    .calendar-weekdays span {
+        font-size: 11px;
+    }
+    .calendar-day {
+        font-size: 13px;
+        border-radius: 7px;
+    }
+    .calendar-header h2 {
+        font-size: 17px;
+    }
+    .month-arrow {
+        width: 40px; /* easier to tap */
+        height:

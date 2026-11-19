@@ -18,3 +18,18 @@ const hiddenElements = document.querySelectorAll(
 hiddenElements.forEach((element) => {
     observer.observe(element);
 });
+const navbar = document.querySelector('.navbar');
+const toggle = document.querySelector('.menu-toggle');
+
+toggle.addEventListener('click', () => {
+    const open = navbar.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+});
+
+// Close the menu after tapping a link
+navbar.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+        navbar.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+    });
+});

@@ -96,7 +96,7 @@
     font-size: 28px;
     font-weight: 800;
 }
-.dash-header p {
+.dashheader p {
     color: var(--muted);
     margin-top: 4px;
 }
@@ -272,4 +272,88 @@
 .rowbtn:disabled {
     opacity: 0.5;
     cursor: not-allowed;
+}
+@media (max-width: 860px) {
+    .barberdashboard {
+        grid-template-columns: 1fr; /* one column: top bar, then content */
+    }
+
+    /* Sidebar becomes a sticky top bar */
+    .dashsidebar {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        height: auto;
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+    }
+    .dashlogo {
+        margin: 0;
+        font-size: 16px;
+    }
+    .dashlogo img {
+        width: 30px;
+        height: 30px;
+    }
+    .navdash {
+        flex-direction: row;
+        margin-left: auto; /* pushes nav and log out to the right */
+    }
+    .dash-logout {
+        margin-top: 0; /* cancels the desktop margin-top: auto */
+    }
+
+    .dashmain {
+        padding: 24px 16px;
+        gap: 16px;
+    }
+    .dashheader h1 {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+    /* Icons only in the top bar, but screen readers still hear the labels */
+    .navdash a span,
+    .dash-logout span {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+    }
+    .navdash a,
+    .dash-logout {
+        padding: 11px;
+    }
+
+    .dashcardnext,
+    .lastdashcard {
+        padding: 16px;
+    }
+    .dashcardnext h2 {
+        font-size: 19px;
+    }
+    .card-actions .dashbutton {
+        flex: 1;
+        justify-content: center; /* full-width tappable buttons */
+    }
+
+    .dashstats {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .bookingslist li {
+        flex-wrap: wrap; /* status pill and row buttons drop under the text if tight */
+    }
+    .rowactions {
+        flex-wrap: wrap;
+    }
+    .rowbtn {
+        padding: 8px 14px; /* bigger tap target */
+    }
 }

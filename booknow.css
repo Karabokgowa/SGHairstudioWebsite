@@ -13,11 +13,10 @@
     --muted: #6b5f4d;
 
     margin: 0;
-    padding: 40px;
+    padding: 40px clamp(16px, 8vw, 200px);
     background: var(--cream);
     color: var(--ink);
     font-family: 'JAKARTA';
-    padding: 40px 200px;
 }
 .bookhaircutpage h1,
 .bookhaircutpage p {
@@ -61,4 +60,20 @@
     background-color: #e4d8b8;
     border-radius: 10px;
     color: black;
+}
+@media (max-width: 600px) {
+    .bookhaircutpage {
+        padding: 24px 16px;
+    }
+    .bookhaircutpage h1 {
+        font-size: 1.6rem;
+    }
+    .haircutsgrid {
+        grid-template-columns: 1fr; /* one card per row, and 260px can't overflow a 320px screen */
+        gap: 16px;
+    }
+    .cardcontent .btn {
+        text-align: center;
+        padding: 12px 16px; /* bigger tap target */
+    }
 }
