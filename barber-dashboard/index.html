@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Barber Dashboard</title>
+        <link rel="icon" type="image/svg+xml" href="images/sg-logo-mark.svg" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        />
+        <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+        <link rel="stylesheet" href="barberdashboard.css" />
+
+        <script type="module" src="dashboard.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
+    </head>
+    <body class="barberdashboard">
+        <aside class="dashsidebar">
+            <a class="dashlogo" href="index.html">
+                <img src="images/sg-logo-mark.svg" alt="" />
+                <span>SGHairstudio</span>
+            </a>
+            <nav class="navdash">
+                <a class="active" href="barberdashboard.html">
+                    <i class="fa-solid fa-table-columns"></i>
+                    <span>Dashboard</span>
+                </a>
+            </nav>
+
+            <a class="dash-logout" href="login.html">
+                <i class="bx bx-log-out"></i>
+                <span>Log out</span>
+            </a>
+        </aside>
+
+        <main class="dashmain">
+            <header class="dashheader">
+                <div>
+                    <h1 id="greeting">Greetings, Karabo</h1>
+                    <p>Here's what's coming up.</p>
+                </div>
+            </header>
+
+            <section class="dashcardnext">
+                <div class="card-row">
+                    <span class="next-appointment">Next Appointment</span>
+                    <span class="confirmed success" id="nextStatus">Confirmed</span>
+                </div>
+                <h2 id="nextTitle">Fade</h2>
+                <p id="nextInfo">With Karabo Kgowa, Saturday 14 November at 10:30</p>
+            </section>
+
+            <section class="lastdashcard dashrow">
+                <div class="firstrow dashrow">
+                    <h3>Recent Bookings</h3>
+                </div>
+                <ul class="bookingslist" id="bookingsList">
+                    <li>
+                        <div class="list">
+                            <strong>Mohawk</strong>
+                            <small>Karabo Kgowa, 20 October</small>
+                        </div>
+                        <span class="completed muted">Completed</span>
+                    </li>
+                    <li>
+                        <div class="list">
+                            <strong>Line up</strong>
+                            <small>Einaf Burbs, 22 October</small>
+                        </div>
+                        <span class="completed muted">Completed</span>
+                    </li>
+                    <li>
+                        <div class="list">
+                            <strong>Taper fade</strong>
+                            <small>Einaf Burbs, 29 October</small>
+                        </div>
+                        <span class="completed muted">Completed</span>
+                    </li>
+                </ul>
+            </section>
+        </main>
+    </body>
+</html>
